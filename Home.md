@@ -16,4 +16,4 @@ So you run the program like this:
 
 ./histogram hamlet.txt
 
-HINTS: Look up strtok(), tolower(), strcmp()
+**HINTS:** Look up strtok(), tolower(), strcmp()
