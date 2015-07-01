@@ -18,7 +18,7 @@ Where 787 is the sum and 157.4 was the mean.
 
 
 
-*HINTS:* Look at the atoi() function, as well as fscanf()
+**HINTS**: Look at the atoi() function, as well as fscanf()
 
 
 
